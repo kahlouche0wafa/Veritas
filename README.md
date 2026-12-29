@@ -7,7 +7,9 @@
 > **One sentence:** the verdict logic is a 60-line pure Python function; the
 > LLM only normalises free-text intake and writes the human-readable rationale.
 
-Built for the GSMA MENA Ignite Hackathon prototype phase.
+**Live demo:** https://veritas-ochre-alpha.vercel.app
+
+Built solo for the GSMA MENA Ignite Hackathon 2026, where it was selected among the top 25 ideas.
 
 ---
 
@@ -49,23 +51,25 @@ free-text claim
 
 ## Run it
 
-Backend:
+Backend (from the repo root):
 ```bash
-cd C:/veritas/backend
+cd backend
 python -m pip install -r requirements.txt
 python -m uvicorn veritas.api:app --host 127.0.0.1 --port 8765
 ```
 
 Frontend:
 ```bash
-cd C:/veritas/frontend
+cd frontend
 npm install
 npm run dev -- --port 5174
 ```
 
 Open `http://localhost:5174`. Interactive API docs at `http://127.0.0.1:8765/docs`.
 
-## Configuration (`.env` at `C:/veritas/.env`)
+## Configuration (`.env` at the repo root)
+
+Copy `.env.example` to `.env` at the repo root and fill in your keys.
 
 | Var | Purpose | Required |
 |---|---|---|
@@ -174,7 +178,7 @@ on live calls.
 
 ## Demo scripts
 
-Run any of these from `C:/veritas/backend`:
+Run any of these from `backend/`:
 
 | Script | Proves |
 |---|---|
